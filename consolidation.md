@@ -21,3 +21,12 @@
 |03|Dispense the water|
 |04|Sprinkle water|
 |05|Sense the low level of water in the container||
+
+
+# PROBLEM DEFINITION:
+
+Design a automatic gardening bot, to maintain vertical garden such that the machine is easy to handle.
+
+The cost of the machine must not exceed ₹5000 and also the weight must not exceed 2kg. The machine should be able to water one plant at a time. The volume of the machine 1.5 feet
+
+The machine must be capable to sense the moisture in the soil,so that it can dispense the water and also sprinkle the water.It must also store the water and if not,it must sense the low level of water and indicate to refill.
