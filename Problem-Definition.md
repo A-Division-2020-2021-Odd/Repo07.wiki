@@ -4,9 +4,9 @@
 | -----|------------------------------------------|--------|----|------|-----|
 |1 | How should the machine be? | It should be automatic and easy to use. | X |
 |2 | What would be the cost of the machine ?|It cost's around Rs.4000/- to Rs.5000/- |  |X|
-|3| What are your acceptation from the machine? |It should be controlled by a remote.| | | X|
+|3| What are your acceptation from the machine? |It should be remote control.| | | X|
 |4| What are the dimensions of the machine?| It should be around 1.5-2 feet| |X|
-|5| what kind of Gardening bot do you want?| Watering bot|X| 
+|5| what kind of Gardening bot do you want?| Watering bot |X| 
 
 2) List of the questions and answers for user 2
   
