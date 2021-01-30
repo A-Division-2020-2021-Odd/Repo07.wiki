@@ -13,8 +13,7 @@ Design a automatic gardening bot, to maintain vertical garden such that the mach
 |-----|-------------------|----------|-----------------------------------|
 |01|Cost must be between ₹4000-₹5000|garderner||
 |02|Weight should not exceed 2kg||
-|03|Machine can water only one plant at a time|||
-|04|The watering can be done to the height of 1.5 feet|||
+
 
 # PROBLEM DEFINITION:
 The cost of the machine must not exceed ₹5000 and also the weight must not exceed 2kg. The machine should be able to water one plant at a time. The volume of the machine 1.5 feet
