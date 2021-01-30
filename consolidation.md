@@ -11,7 +11,7 @@ Design a automatic gardening bot, to maintain vertical garden such that the mach
 # B.Consolidation of Constraints:
 |SL. NO.|List all contraints|User group|Write (Common,unique,contradictory)|
 |-------|-------------------|----------|-----------------------------------|
-|01|Cost must be between ₹4000-₹5000|garderner||
+|01|Cost must be between ₹4000-₹5000|gardener||
 |02|Weight should not exceed 2kg|| 
 |03|Dimensions must 1.5ft*1.5ft*1.5ft|
 
