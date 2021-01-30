@@ -22,7 +22,7 @@ The cost of the machine must not exceed ₹5000 and also the weight must not exc
 # C. Consolidation of Functions:
 |SL.NO| List all functions| User group| Write (Common, unique, contradictory)|
 |-----|-------------------|----------|---------------------------------------|
-|01||Loosening the soil|
+|01|Loosening the soil|
 |02|Sense the moisture|
 |03|Watering|
 |04|Sprinkling|
