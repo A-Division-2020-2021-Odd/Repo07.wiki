@@ -14,5 +14,5 @@
 |------|-----------------------------------------|--------|-----|-----|----|
 |1| Do you want the machine to perform automatically or manually? | Automatically |X|
 |2| How many hours dose machine can work? | 12 Hours a day. || X|
-|3| What is the main function of ur bot?|Watering | | |X |
+|3| What is the main function of the bot?|Watering | | |X |
 |4| Is the bot stagnant?| No it's a moving bot||| X|
