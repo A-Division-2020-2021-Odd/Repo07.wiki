@@ -2,8 +2,8 @@
 
 |SL.NO|List all objectives|User group|Write (Common,unique,contradictory)|
 |-----|-------------------|----------|-----------------------------------|
-|01|Automatic|Gardener||
-|02|Easy to handle|Gardener||
+|01|Automatic|Gardener|unique|
+|02|Easy to handle|Gardener|common|
 
 # PROBLEM DEFINITION:
 Design a automatic gardening bot, to maintain vertical garden such that the machine is easy to handle.
@@ -11,9 +11,9 @@ Design a automatic gardening bot, to maintain vertical garden such that the mach
 # B.Consolidation of Constraints:
 |SL. NO.|List all contraints|User group|Write (Common,unique,contradictory)|
 |-------|-------------------|----------|-----------------------------------|
-|01|Cost must be between ₹4000-₹5000|gardener||
-|02|Weight should not exceed 2kg|| 
-|03|Dimensions must 1.5ft*1.5ft*1.5ft|
+|01|Cost must be between ₹4000-₹5000|gardener|contradictory|
+|02|Weight should be between 5kg|gardener|unique|
+|03|Dimensions must 1.5ft*1.5ft*1.5ft|gardener|common|
 
 
 # PROBLEM DEFINITION:
@@ -22,10 +22,10 @@ The cost of the machine must not exceed ₹5000 and also the weight must not exc
 # C. Consolidation of Functions:
 |SL.NO| List all functions| User group| Write (Common, unique, contradictory)|
 |-----|-------------------|----------|---------------------------------------|
-|01|Loosening the soil|
-|02|Sense the moisture|
-|03|Watering/ sprinkling|
-|04|Watering level sensing|
+|01|Loosening the soil|gardener|unique|
+|02|Sense the moisture|gardener|common|
+|03|Watering/ sprinkling|gardener|common|
+|04|Water level sensing|gardener|unique|
 
 # PROBLEM DEFINITION:
 The machine must loosen the soil, so that it can sense the moisture content of the soil. It must water the plant and also it has to sprinkle the water. It must sense the low level of water and indicate to refill.
