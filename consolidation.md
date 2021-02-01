@@ -5,7 +5,7 @@
 |01|Automatic|Gardener|unique|
 |02|Easy to handle|Gardener|common|
 
-# PROBLEM DEFINITION:
+# PROBLEM DEFINITION OF OBJECTIVES:
 Design a automatic gardening bot, to maintain a garden such that the machine is easy to handle.
 
 # B.Consolidation of Constraints:
@@ -16,7 +16,7 @@ Design a automatic gardening bot, to maintain a garden such that the machine is 
 |03|Dimensions must 1.5ft*1.5ft*1.5ft|gardener|common|
 
 
-# PROBLEM DEFINITION:
+# PROBLEM DEFINITION OF CONSTRAINTS:
 The cost of the machine must not exceed ₹5000 and also the weight must not exceed 5kg. The volume of the machine should be 1.5 feet
 
 # C. Consolidation of Functions:
@@ -29,7 +29,7 @@ The cost of the machine must not exceed ₹5000 and also the weight must not exc
 |05|Water level sensing|gardener|unique|
 
 
-# PROBLEM DEFINITION:
+# PROBLEM DEFINITION FUNCTIONS:
 The machine must move,loosen the soil, so that it can sense the moisture content of the soil. It must water the plant or it has to sprinkle the water. It must sense the low level of water and indicate to refill.
 
 
