@@ -28,9 +28,14 @@ The information regarding gardening bot is taken from the following source:
 
 1}Automatic plant pot prototype
 
+Design and Development:An automatic plant pot prototype.It has automatic watering, moisture control and automatic fertilization which helps a plant to grow normally and healthy.
+
+
 2}Plant watering autonomous robot
+During summers, most people are too lazy to water the potted plants on their rooftop gardens every day. Explained in this section is a simple and exciting automatic plant watering system that you can build yourself in just a few hours. It is an Arduino based automatic plant watering system that uses a soil moisture sensor. 
 
 3}Farm bot
+
 
 4}Plant Irrigation Water Sprinkler Agriculture Robot
 
