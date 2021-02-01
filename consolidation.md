@@ -17,7 +17,7 @@ Design a automatic gardening bot, to maintain a garden such that the machine is 
 
 
 # PROBLEM DEFINITION:
-The cost of the machine must not exceed ₹5000 and also the weight must not exceed 2kg. The volume of the machine should be 1.5 feet
+The cost of the machine must not exceed ₹5000 and also the weight must not exceed 5kg. The volume of the machine should be 1.5 feet
 
 # C. Consolidation of Functions:
 |SL.NO| List all functions| User group| Write (Common, unique, contradictory)|
