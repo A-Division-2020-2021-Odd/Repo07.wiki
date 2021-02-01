@@ -29,7 +29,8 @@ Concept-4
 ![IMG_20210201_101146__01](https://user-images.githubusercontent.com/76861727/106416132-bd503180-6476-11eb-9bb6-dbfa57dbead3.jpg)
 
 Morph Chart-
-[Final One.docx](https://github.com/A-Division-2020-2021-Odd/Repo07/files/5901948/Final.One.docx)
+![Final One - Word 01-02-2021 10_40_09 AM (2)](https://user-images.githubusercontent.com/76861727/106417613-81b76680-647a-11eb-8c4f-3e7a104e4f20.png)
+
 
 
 
