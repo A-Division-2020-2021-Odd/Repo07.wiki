@@ -29,12 +29,9 @@ Concept-4
 ![IMG_20210201_101146__01](https://user-images.githubusercontent.com/76861727/106416132-bd503180-6476-11eb-9bb6-dbfa57dbead3.jpg)
 
 Morph Chart-
-![Final One - Word 01-02-2021 10_40_09 AM (2)](https://user-images.githubusercontent.com/76861727/106417613-81b76680-647a-11eb-8c4f-3e7a104e4f20.png)
-
-![Final One - Word 01-02-2021 10_40_15 AM (2)](https://user-images.githubusercontent.com/76861727/106417681-a4e21600-647a-11eb-95ed-ce36bfee2718.png)
 
 
-![Final One - Word 01-02-2021 10_40_20 AM (2)](https://user-images.githubusercontent.com/76861727/106417790-d8bd3b80-647a-11eb-9cf1-8c5b4e1acf75.png)
+![Final One - Word 01-02-2021 10_51_59 AM (2)](https://user-images.githubusercontent.com/76861727/106418236-dc04f700-647b-11eb-8309-b66141f335b8.png)
 
 
 
