@@ -15,3 +15,8 @@
 Concept-1
 
 ![IMG_20210201_095245](https://user-images.githubusercontent.com/76861727/106415673-b117a480-6475-11eb-8b5b-2aa96c922eed.jpg)
+
+Concept-2
+
+![aadb7iabckaouc](https://user-images.githubusercontent.com/76861727/106415908-41ee8000-6476-11eb-8df5-07db3910e35c.jpg)
+
