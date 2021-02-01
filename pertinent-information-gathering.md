@@ -1,16 +1,16 @@
-##   GARDENING BOT
+#  GARDENING BOT
 
-###  NEED STATEMENT:
+##  NEED STATEMENT:
 
 Design and develop a gardening bot such that it can automatically sense the moisture content in the soil, and water the plants.
 
-### INTRODUCTION:
+## INTRODUCTION:
 
  An automated gardening system is used to develop and to optimize the use of water for plants and verify water scarcity problem. It is difficult to manually assess the amount of moisture required in the soil for the healthy growth of plants therefore the soil is either left dry for a long period of time, or flooded unnecessarily hence both destroy the nutrients and minerals from the soil that are vital for the plants.                                                
  The  optimal  quantity  of  water  is  vital  to  the  growth  of plants where the level of moisture in the soil is  one of the factors  responsible  for the  healthy growth  of plants.  Due to  limited  water  resources  and  water  scarcity  it  is important to make efficient use of water resources for the quality growth of plants.
  Our aim is to build a automatic gardening bot which can reduce human effort.
  
-### IMPOTANCE OF GARDENING BOT:
+## IMPOTANCE OF GARDENING BOT:
 
 Gardening bot helps to control the growth of plants automatically.
 
@@ -24,7 +24,7 @@ The information regarding gardening bot is taken from the following source:
 
 2} Youtube
 
-### Types of Gardening bot:
+##  Types of Gardening bot:
 
 1}Automatic plant pot prototype
 
@@ -34,7 +34,7 @@ The information regarding gardening bot is taken from the following source:
 
 4}Plant Irrigation Water Sprinkler Agriculture Robot
 
-### Reference:
+##  Reference:
 
 https://www.researchgate.net/publication/311576515_App_based_Garden_Bot_for_Regulation_of_Water_Level_in_plants
 
