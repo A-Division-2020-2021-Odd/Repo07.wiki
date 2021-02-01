@@ -11,3 +11,7 @@
 
 **# CLUSTERED FUNCTION TREE:**
 ![FUNCTION TREE - PowerPoint 01-02-2021 12_45_51 AM (2)](https://user-images.githubusercontent.com/76861727/106415460-364e8980-6475-11eb-9e77-f525f3ddf5dd.png)
+
+Concept-1
+
+![IMG_20210201_095245](https://user-images.githubusercontent.com/76861727/106415673-b117a480-6475-11eb-8b5b-2aa96c922eed.jpg)
