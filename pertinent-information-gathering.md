@@ -1,198 +1,47 @@
-VERTICAL GARDENING BOT
+GARDENING BOT
 
+NEED STATEMENT:
+
+Design and develop a gardening bot such that it can automatically sense the moisture content in the soil, and water the plants.
 
 INTRODUCTION:
-Nowadays, a lot of people spend most of their days in closed buildings: offices, apartments or hospital rooms. Vertical gardens create an opportunity for modern people to experience the nature indoors. Additionally, they clean the air, insulate rooms and improve mood along with concentration.
 
-This Vertical garden can be installed in a hospital and in consequence, in any other indoor space like in house, school, etc.
-Two plants species like Snake plant and Spider plant that are safe for people with allergies and are proved by NASA to efficiently clean the air from harmful substances.
+ An automated gardening system is used to develop and to optimize the use of water for plants and verify water scarcity problem. It is difficult to manually assess the amount of moisture required in the soil for the healthy growth of plants therefore the soil is either left dry for a long period of time, or flooded unnecessarily hence both destroy the nutrients and minerals from the soil that are vital for the plants.                                                
+ The  optimal  quantity  of  water  is  vital  to  the  growth  of plants where the level of moisture in the soil is  one of the factors  responsible  for the  healthy growth  of plants.  Due to  limited  water  resources  and  water  scarcity  it  is important to make efficient use of water resources for the quality growth of plants.
+ Our aim is to build a automatic gardening bot which can reduce human effort.
+ 
+IMPOTANCE OF GARDENING BOT:
 
-Vertical garden are a type of garden which are attractive to see and also known for its medical importance. Vertical garden, also known as green wall is a type of a garden where plants grow vertically instead of growing horizontally on the ground. This method of gardening is applied for design purposes or space saving.
-https://www.researchgate.net/publication/341444203_Natmural_Make_Life_Green_Again_Vertical_Garden_Solution_Final_Report_Group_2 [PAGE NUMBER-8, FIG1]
-The above figure represents a simple vertical garden which is handled manually.
+Gardening bot helps to control the growth of plants automatically.
 
-Vertical gardens have many benefits apart from their appearance.
+An automatic Gardening helps to reduce manual effort.
 
-Plants absorb chemicals in the air and make it less polluted. This works very well for indoor spaces, but it is less effective in ventilated rooms or outdoor spaces. This is especially important in the urban environment, where there are not many green areas and there is a lot of pollution.
+Source of information:
 
-The garden also makes the air humidified. This is especially important in closed indoor spaces like offices and other places where we spend a lot of our time through which we can face many diseases.
+The information regarding gardening bot is taken from the following source:
 
-1] AUTOMATIC VERTICALGARDENING:
+1} Internet
 
-The garden can be divided into 3 parts: a handle, main body and watering system. It is built of a bamboo poles.
+2} Youtube
 
-The below figure represents a model of vertical gardening:
-https://www.researchgate.net/publication/341444203_Natmural_Make_Life_Green_Again_Vertical_Garden_Solution_Final_Report_Group_2 [PAGE NUMBER-54, FIG4.6]
+Types of Gardening bot:
 
-Bamboo can be used to contain the pots in it because of its structure and for its water resistant properties. Bamboo is also very strong when compared to other woods.
+1}Automatic plant pot prototype
 
-https://www.researchgate.net/publication/341444203_Natmural_Make_Life_Green_Again_Vertical_Garden_Solution_Final_Report_Group_2 [PAGE NUMBER-57, FIG4.8]
-The figure represents of the plants grown in non-woven material.
+2}Plant watering autonomous robot
 
-Non-woven material is a type of cotton which is widely used in industrial purposes. The material is known for its water retaining property.
+3}Farm bot
 
-Water container is used to store the water for the watering system and to prevent leaking. The container can be made up of a material like iron coated with zinc, to prevent rusting. The plants growing in the vertical garden prototype do not need a lot of water.
+4}Plant Irrigation Water Sprinkler Agriculture Robot
 
-https://www.researchgate.net/publication/341444203_Natmural_Make_Life_Green_Again_Vertical_Garden_Solution_Final_Report_Group_2 [PAGE NUMBER-62, FIG50 and FIG51]
+Reference:
 
-The above two figures are of two types of plants called SNAKE PLANT and SPIDER PLANT which can be grown in garden in indoor space so to control the allergic diseases.
+https://www.researchgate.net/publication/311576515_App_based_Garden_Bot_for_Regulation_of_Water_Level_in_plants
 
-Watering system can be designed to work automatically in order to make the garden, easier to maintain in places. 
+https://www.allaboutcircuits.com/news/farmbot-intends-to-revolutionize-home-gardening/
 
- https://www.researchgate.net/publication/341444203_Natmural_Make_Life_Green_Again_Vertical_Garden_Solution_Final_Report_Group_2 [PAGE NUMBER-64, FIG52]
-      The figure represents the structure of watering system.
+https://nevonprojects.com/plant-irrigation-water-sprinkler-robot/
 
-COST ESTIMATION:
-|SL. NO.|COMPONENT REQUIRED|COMPONENT REPLACEMENT|ESTIMATED COST|
-|       |                  |                     |              |
-|01|Bamboo poll|            -|100|
-|02|Four plants to grow in the garden|Two –three plants|600-800|
-|03|Raspberry Pi Zero controller|Arduino Mega 2560|700|
-|04|Soil moisture sensor|-|100-200|
-|05|Water level sensor|-|1000-1300|
-|06|Temperature and Humidity sensor DHT 11|-|200|
-|07|Memory card micro SD 8GB|	Not needed|	350|
-|08|Prototyping board|	          -|	200-400|
-|09|Wood vanish|	          -|	210|
-|10| 	Water tank/container|-|200|
-|11|Total sum|	          -| 	Maximum=  4460|
-|12|Total budget|	-|	Maximum=   4000
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+https://www.youtube.com/watch?v=BqYrAWssrrY
 
 
