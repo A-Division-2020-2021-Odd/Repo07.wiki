@@ -26,6 +26,7 @@ The cost of the machine must not exceed ₹5000 and also the weight must not exc
 |02|Sense the moisture|gardener|common|
 |03|Watering/ sprinkling|gardener|common|
 |04|Water level sensing|gardener|unique|
+|05|movement|
 
 # PROBLEM DEFINITION:
 The machine must loosen the soil, so that it can sense the moisture content of the soil. It must water the plant and also it has to sprinkle the water. It must sense the low level of water and indicate to refill.
