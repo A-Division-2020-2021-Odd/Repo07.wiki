@@ -10,7 +10,7 @@ Design and develop a gardening bot such that it can automatically sense the mois
  The  optimal  quantity  of  water  is  vital  to  the  growth  of plants where the level of moisture in the soil is  one of the factors  responsible  for the  healthy growth  of plants.  Due to  limited  water  resources  and  water  scarcity  it  is important to make efficient use of water resources for the quality growth of plants.
  Our aim is to build a automatic gardening bot which can reduce human effort.
  
-## IMPOTANCE OF GARDENING BOT:
+## IMPORTANCE OF GARDENING BOT:
 
 Gardening bot helps to control the growth of plants automatically.
 
