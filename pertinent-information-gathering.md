@@ -1,6 +1,6 @@
-### GARDENING BOT
+##   GARDENING BOT
 
-## NEED STATEMENT:
+###  NEED STATEMENT:
 
 Design and develop a gardening bot such that it can automatically sense the moisture content in the soil, and water the plants.
 
